@@ -1,12 +1,12 @@
 {
- "name": "RAFIQ",
+ "name": "RAFIQ by OOS",
  "short_name": "RAFIQ",
- "description": "RAFIQ \u00b7 Money coach",
+ "description": "RAFIQ by OOS \u00b7 Money coach. Simple systems. Properly run.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#F3F3EE",
- "theme_color": "#F3F3EE",
+ "background_color": "#F4F2ED",
+ "theme_color": "#111214",
  "icons": [
   {
    "src": "icon-192.png",
